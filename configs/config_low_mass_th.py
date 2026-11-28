@@ -33,14 +33,14 @@ sigma_e_summary = {
         "sensor": "MKID", # MeV
         "url": "https://link.springer.com/article/10.1140/epjc/s10052-024-12714-9",
     },
-    "PAA-KIPM 2027": {
+    "PAA-KIPM 2030": {
         "baseline_sigma_e_exp": 10*1e-3, # ev
         "baseline_sigma_e_abs_exp": 6*1e-3, # ev
         "total_eff": 0.6, # ev
         "nr_dm_mass_th_spin_ind_exp": False, # MeV
         "sensor": "MKID", # MeV
     },
-    "QUBIT 2027": {
+    "QUBIT 2030": {
         "baseline_sigma_e_exp": 1*1e-3, # ev
         # "baseline_sigma_e_abs_/exp": 6*1e-3, # ev
         # "total_eff": 0.6, # ev
@@ -71,8 +71,8 @@ def update_exp_threshold(data, exp_name):
 # Example usage:
 update_exp_threshold(sigma_e_summary, "KIPM 2024")  # set to 5 MeV
 update_exp_threshold(sigma_e_summary, "BULLKID 2024")  # set to 5 MeV
-update_exp_threshold(sigma_e_summary, "PAA-KIPM 2027")  # set to 5 MeV
-update_exp_threshold(sigma_e_summary, "QUBIT 2027")  # set to 5 MeV
+update_exp_threshold(sigma_e_summary, "PAA-KIPM 2030")  # set to 5 MeV
+update_exp_threshold(sigma_e_summary, "QUBIT 2030")  # set to 5 MeV
 
 def convert_sigma_e_df(sigma_e_summary=sigma_e_summary):
     # --- Flatten dictionary into a DataFrame
