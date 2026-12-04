@@ -34,7 +34,7 @@ sigma_e_summary = {
         "url": "https://link.springer.com/article/10.1140/epjc/s10052-024-12714-9",
     },
     "PAA-KIPM 2030": {
-        "baseline_sigma_e_exp": 10*1e-3, # ev
+        "baseline_sigma_e_exp": 20*1e-3, # ev
         "baseline_sigma_e_abs_exp": 6*1e-3, # ev
         "total_eff": 0.6, # ev
         "nr_dm_mass_th_spin_ind_exp": False, # MeV
